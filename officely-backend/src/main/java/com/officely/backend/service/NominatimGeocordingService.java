@@ -27,7 +27,7 @@ public class NominatimGeocordingService implements Geocoding {
             String url =  "https://nominatim.openstreetmap.org/search?q=" + encoded + "&format=json&limit=1";
 
             HttpHeaders headers = new HttpHeaders();
-            headers.add("User-Agent", "officely-backend/1.0 (01189002@pw.edu.pl)");
+            headers.add("User-Agent", "officely-backend/1.0 (https://github.com/fumple/PW2025Z-React-Officely)");
             RequestEntity<Void> request = RequestEntity.get(URI.create(url)).headers(headers).build();
 
             var response = restTemplate.exchange(request, Map[].class);
